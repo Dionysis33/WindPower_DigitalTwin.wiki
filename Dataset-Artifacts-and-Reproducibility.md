@@ -2,6 +2,8 @@
 
 The project uses the DaKS / Kassel synthetic wind power dataset. The raw dataset is not redistributed in this repository; users are responsible for obtaining it from the official source and respecting dataset terms.
 
+Official dataset source: `https://daks.uni-kassel.de/entities/dataset/57ea0681-d8b2-4e76-b31d-578178961f87`
+
 ## Data Role
 
 The pipeline transforms locally available raw DaKS files into forecasting-ready processed artifacts. The target variable and feature groups are documented in the repository data guide, along with train/validation/test split expectations and leakage-prevention principles.

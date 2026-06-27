@@ -20,6 +20,16 @@ The implemented canonical tabular benchmark includes:
 
 Within this implemented canonical full-dataset tabular benchmark, XGBoost is documented as the lowest-MAE model. That statement should not be generalized beyond this benchmark space.
 
+## Canonical Metrics
+
+| Model | MAE | RMSE | R² |
+|---|---:|---:|---:|
+| XGBoost | 0.0657 | 0.1135 | 0.860 |
+| MLP | 0.0680 | 0.1153 | 0.856 |
+| Persistence | 0.0698 | 0.1304 | 0.816 |
+| Random Forest | 0.0710 | 0.1188 | 0.847 |
+| Linear Regression | 0.0727 | 0.1203 | 0.843 |
+
 ## What Does Not Replace The Benchmark
 
 The following do not replace `data/processed/baseline_metrics.csv`:
